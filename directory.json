@@ -2,8 +2,24 @@
   "ergo_directory": "1",
   "name": "Kickstand public directory",
   "description": "Public data pages indexed by source. Follow each entry to its canonical page and correction route.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-02",
   "entries": [
+    {
+      "subject": "https://www.census.gov/data/developers/data-sets/acs-5year.html",
+      "subject_normalized": "https://census.gov/data/developers/data-sets/acs-5year.html",
+      "bundle": "https://raw.githubusercontent.com/lavallee/kickstand-directory/main/pages/",
+      "slug": "acs-5year",
+      "title": "American Community Survey 5-year estimates",
+      "publisher": "U.S. Census Bureau",
+      "updated": "2026-12-02",
+      "contribute": "https://github.com/lavallee/kickstand-directory/issues",
+      "recognizes": {
+        "domains": [
+          "api.census.gov"
+        ]
+      },
+      "years": "Illustrated with 2015–2019 and 2020–2024"
+    },
     {
       "subject": "https://www.nj.gov/education/finance/fp/acfr/",
       "subject_normalized": "https://nj.gov/education/finance/fp/acfr",
