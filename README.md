@@ -25,7 +25,7 @@ This directory uses Ergo’s data-page format. It indexes the original public pa
 - [NJDOE TGES Fund Balance (Indicators 20 & 21)](https://njschooldata.fyi/data/ergo/tges-fund-balance.md)
 - [NJDOE User-Friendly Budgets](https://njschooldata.fyi/data/ergo/ufb.md)
 
-[Search and read report summaries](https://kickstand.fyi/directory/) · [Machine-readable directory](https://raw.githubusercontent.com/lavallee/kickstand-directory/main/directory.json) · [Kickstand](https://kickstand.fyi/)
+[Search and read report summaries](https://lavallee.github.io/kickstand/directory/) · [Machine-readable directory](https://raw.githubusercontent.com/lavallee/kickstand-directory/main/directory.json) · [Kickstand](https://lavallee.github.io/kickstand/)
 
 ## What is in here
 

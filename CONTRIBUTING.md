@@ -11,7 +11,7 @@ and destination before it sends anything.
 
 Directory issues cover broken index links, Kickstand summaries, and reports
 hosted in this repository. Find the original report and its correction route
-from the [public browse page](https://kickstand.fyi/directory/).
+from the [public browse page](https://lavallee.github.io/kickstand/directory/).
 
 ## Adding your pages
 
