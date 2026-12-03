@@ -20,8 +20,8 @@ ENTRY_KNOWN = {
 }
 # Pages this directory is itself the home of are served from here. Any other
 # entry naming us in `contribute` is claiming a home it does not have.
-SELF = ("github.com/lavallee/ergo-directory", "lavallee.github.io/ergo-directory",
-        "raw.githubusercontent.com/lavallee/ergo-directory")
+SELF = ("github.com/lavallee/kickstand-directory", "lavallee.github.io/kickstand-directory",
+        "raw.githubusercontent.com/lavallee/kickstand-directory")
 PAGES = Path(__file__).parent / "pages"
 RECOGNIZES_KNOWN = {"domains", "filenames", "columns"}
 URL = re.compile(r"^https?://\S+$")

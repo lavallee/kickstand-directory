@@ -1,8 +1,8 @@
 {
   "ergo_directory": "1",
-  "name": "ergo default directory",
-  "description": "Public ergo data pages, indexed by subject. Entries point at each publisher's own bundle; this directory holds no page content.",
-  "updated": "2026-07-31",
+  "name": "Kickstand public directory",
+  "description": "Public data pages indexed by source. Follow each entry to its canonical page and correction route.",
+  "updated": "2026-12-03",
   "entries": [
     {
       "subject": "https://www.nj.gov/education/finance/fp/acfr/",

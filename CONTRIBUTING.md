@@ -49,7 +49,7 @@ becomes the canonical copy:
    in your private tree.
 2. Open a PR adding `<slug>.md` to `pages/` and an entry to `directory.json`
    whose `bundle` is
-   `https://raw.githubusercontent.com/lavallee/ergo-directory/main/pages/`
+   `https://raw.githubusercontent.com/lavallee/kickstand-directory/main/pages/`
    and whose `contribute` is this repository's issues.
 3. In your own copy, record `[[dataset.derived_from]]` with that URL, today's
    date, and the `hash` — `ergo diverge` prints it.

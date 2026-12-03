@@ -1,11 +1,30 @@
-# ergo-directory
+# Kickstand directory
 
-An index of published [ergo](https://github.com/lavallee/ergo) data pages, so
+An index of published [ergo](https://github.com/lavallee/kickstand) data pages, so
 an agent or a person can ask one place: **does anyone document this dataset?**
 
 This is the default directory. It is not the only one, and it is not meant to
 be — running your own is a JSON file in a git repo, and consumers mix as many
 as they like.
+
+## Browse datasets
+
+This directory uses Ergo’s data-page format. It indexes the original public pages and links to their canonical homes. The School Performance Reports page is still maintained in the original Ergo directory.
+
+- [NJ District Auditor's Management Reports](https://njschooldata.fyi/data/ergo/auditor-management-reports.md)
+- [NJDOE Certificated Staff](https://njschooldata.fyi/data/ergo/certificated-staff.md)
+- [District source notes (knowledge layer)](https://njschooldata.fyi/data/ergo/district-source-notes.md)
+- [NJDOE ESSA Accountability Calculation Workbooks](https://njschooldata.fyi/data/ergo/essa-accountability-workbooks.md)
+- [NJ DOE Fall Enrollment Reports](https://njschooldata.fyi/data/ergo/fall-enrollment.md)
+- [NJDOE IDEA Section 618 Classification Rates](https://njschooldata.fyi/data/ergo/idea-classification-rates.md)
+- [NJDOE Non-Certificated Staff](https://njschooldata.fyi/data/ergo/noncertificated-staff.md)
+- [NJ School Performance Reports](https://raw.githubusercontent.com/lavallee/ergo-directory/main/pages/spr.md)
+- [NJDOE SPR Discipline and Safety](https://njschooldata.fyi/data/ergo/spr-discipline-safety.md)
+- [NJDOE K-12 State Aid (GBM District Details)](https://njschooldata.fyi/data/ergo/state-aid.md)
+- [NJDOE TGES Fund Balance (Indicators 20 & 21)](https://njschooldata.fyi/data/ergo/tges-fund-balance.md)
+- [NJDOE User-Friendly Budgets](https://njschooldata.fyi/data/ergo/ufb.md)
+
+[Machine-readable directory](https://raw.githubusercontent.com/lavallee/kickstand-directory/main/directory.json) · [Kickstand](https://kickstand.fyi/)
 
 ## What is in here
 
@@ -113,7 +132,7 @@ Add it to your project's `ergo-sources.toml`:
 ```toml
 [[source]]
 name = "default"
-url = "https://raw.githubusercontent.com/lavallee/ergo-directory/main/directory.json"
+url = "https://raw.githubusercontent.com/lavallee/kickstand-directory/main/directory.json"
 ```
 
 Consumers query every configured source and return every hit, tagged with
