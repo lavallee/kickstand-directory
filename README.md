@@ -9,8 +9,9 @@ as they like.
 
 ## Browse datasets
 
-This directory uses Ergo’s data-page format. It indexes the original public pages and links to their canonical homes. The School Performance Reports page is still maintained in the original Ergo directory.
+This directory uses Ergo’s data-page format. It indexes the original public pages and links to their canonical homes. The School Performance Reports page is still maintained in the original Ergo directory. Kickstand hosts the ACS 5-year report.
 
+- [American Community Survey 5-year estimates](pages/acs-5year.md)
 - [NJ District Auditor's Management Reports](https://njschooldata.fyi/data/ergo/auditor-management-reports.md)
 - [NJDOE Certificated Staff](https://njschooldata.fyi/data/ergo/certificated-staff.md)
 - [District source notes (knowledge layer)](https://njschooldata.fyi/data/ergo/district-source-notes.md)
@@ -24,7 +25,7 @@ This directory uses Ergo’s data-page format. It indexes the original public pa
 - [NJDOE TGES Fund Balance (Indicators 20 & 21)](https://njschooldata.fyi/data/ergo/tges-fund-balance.md)
 - [NJDOE User-Friendly Budgets](https://njschooldata.fyi/data/ergo/ufb.md)
 
-[Machine-readable directory](https://raw.githubusercontent.com/lavallee/kickstand-directory/main/directory.json) · [Kickstand](https://kickstand.fyi/)
+[Search and read report summaries](https://kickstand.fyi/directory/) · [Machine-readable directory](https://raw.githubusercontent.com/lavallee/kickstand-directory/main/directory.json) · [Kickstand](https://kickstand.fyi/)
 
 ## What is in here
 

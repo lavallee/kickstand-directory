@@ -1,5 +1,18 @@
 # Contributing
 
+## Sharing a specific finding
+
+For an existing report, start with its listed correction route. Include the
+release, the finding, how you checked it, and a public source that a maintainer
+can inspect. Identify whether you confirmed the finding in another release,
+observed different behavior, or checked a workaround. Leave private context
+and raw rows out. If an agent drafts the submission, review the exact text
+and destination before it sends anything.
+
+Directory issues cover broken index links, Kickstand summaries, and reports
+hosted in this repository. Find the original report and its correction route
+from the [public browse page](https://kickstand.fyi/directory/).
+
 ## Adding your pages
 
 Open a PR adding entries to `directory.json`. Generate them rather than
@@ -56,7 +69,7 @@ becomes the canonical copy:
 
 Afterwards `ergo diverge` keeps the two in step: what the canonical page has
 gained since you took it, and what your copy carries that it does not. The
-second list is what you owe back. Your private copy stays the working copy;
+second list identifies changes you can review for a public contribution. Your private copy stays the working copy;
 the public one stays the copy anyone can fix.
 
 `check.py` enforces the rest: a hosted entry must have its file in `pages/`,
